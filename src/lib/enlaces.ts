@@ -44,3 +44,9 @@ export const X_DATA = 'https://x.com/datanarraglobal';
 export const IG_DATA = 'https://www.instagram.com/datanarraglobal/';
 /** La página de narraglobal en LinkedIn. */
 export const LINKEDIN_NARRA = 'https://www.linkedin.com/company/narraglobal/';
+
+/** Admin de NarraChat (el bot de WhatsApp). El back office entra ahí sin mail. */
+export const NARRACHAT_ADMIN = (
+  (import.meta.env.VITE_NARRACHAT_URL as string | undefined) ||
+  'https://narraglobal-whatsapp-agent.vercel.app'
+).replace(/\/+$/, '');

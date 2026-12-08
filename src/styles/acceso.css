@@ -44,6 +44,7 @@
 .bo-top .quien{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:rgba(255,255,255,.6)}
 .bo-top .salir{font-family:var(--mono);font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#fff;background:none;border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:5px 11px;cursor:pointer}
 .bo-top .salir:hover{border-color:#fff}
+.bo-top .bo-app{margin:0;display:flex}
 .bo-main{max-width:1080px;margin:0 auto;padding:30px 22px 60px}
 .bo-h{font-family:var(--serif);font-size:24px;font-weight:500;margin-bottom:4px}
 .bo-sub{font-size:13.5px;color:var(--ink-soft);margin-bottom:24px}
