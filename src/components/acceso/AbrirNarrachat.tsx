@@ -21,7 +21,9 @@ const AbrirNarrachat = ({ sesion }: { sesion: Session }) => {
     // pestaña, porque después de esperar el navegador ya no deja abrir otra.
     e.preventDefault();
     const { data, error } = await supabase.auth.refreshSession();
-    if (error || !data.session || !form.current || !token.current) {
+    // Sin refs, el admin cambió de página mientras se renovaba: no lo sacamos de ahí.
+    if (!form.current || !token.current) return;
+    if (error || !data.session) {
       window.location.assign(NARRACHAT_ADMIN + '/admin/login');
       return;
     }
