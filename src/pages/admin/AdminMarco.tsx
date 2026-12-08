@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { useSesion, useEsAdmin } from '@/hooks/useAcceso';
 import MagicLinkForm from '@/components/acceso/MagicLinkForm';
+import AbrirNarrachat from '@/components/acceso/AbrirNarrachat';
 import '@/styles/acceso.css';
 
 /* Marco del back office: exige sesión + rol admin y pinta el header.
@@ -88,6 +89,7 @@ const AdminMarco = ({ children }: { children: ReactNode }) => {
         <img className="wm" src="/land/wm-a.svg" alt="narraglobal" />
         <span className="t">Back office</span>
         <span className="quien">{sesion.user.email}</span>
+        <AbrirNarrachat sesion={sesion} />
         <button className="salir" onClick={() => supabase.auth.signOut()}>
           Salir
         </button>

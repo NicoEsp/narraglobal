@@ -99,6 +99,9 @@ cliente). El `codigo` de la URL es ruteo, no seguridad. Borradores y programados
 3. **Admins**: `nicolassespindola@gmail.com` ya queda sembrado en `admin_emails`. Para sumar a Lisandro:
    `insert into public.admin_emails (email) values ('email-de-lisandro@…');`
    (si ya se había logueado antes de agregarlo, repetir login y listo).
+   Desde el back office, el botón **NarraChat ↗** abre el admin del bot de WhatsApp ya logueado,
+   sin otro email (`/admin/auth/handoff` en narraglobal-narrachat). La URL sale de
+   `VITE_NARRACHAT_URL` (default `https://narraglobal-whatsapp-agent.vercel.app`).
 4. **Marca del tablero**: la muda del 15-09 lleva el wordmark como SVG inline y el zócalo
    con los nombres en texto, así que de `public/tablero/` sólo usa `marca/favicon-azul.png`.
    Las carpetas `logos/`, `medios/` y `fotos/` quedaron de la muda anterior y ya no las
